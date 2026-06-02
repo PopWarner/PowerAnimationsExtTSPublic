@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-06-01T00:00:00Z",
+  "title": "Powerful Animations Asset Library",
+  "description": "SVG animation assets for Power Apps Image controls.",
+  "assets": [
+    {
+      "id": "football-spinner",
+      "title": "Football Spinner",
+      "updated": "2026-06-01T00:00:00Z",
+      "description": "Animated football spinner SVG for Power Apps Image controls.",
+      "category": "Loaders",
+      "access": "free",
+      "tags": ["svg", "loader", "sports", "football"],
+      "thumbnailUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner.svg",
+      "assetUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner.svg",
+      "animated": true
+    },
+    {
+      "id": "football-spinner-2",
+      "title": "Football Spinner 2",
+      "updated": "2026-06-01T00:00:00Z",
+      "description": "Alternate animated football spinner SVG for Power Apps Image controls.",
+      "category": "Loaders",
+      "access": "free",
+      "tags": ["svg", "loader", "sports", "football"],
+      "thumbnailUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner-2.svg",
+      "assetUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner-2.svg",
+      "animated": true
+    }
+  ]
+}
