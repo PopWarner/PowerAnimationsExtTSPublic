@@ -12,8 +12,8 @@
       "category": "Loaders",
       "access": "free",
       "tags": ["svg", "loader", "sports", "football"],
-      "thumbnailUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner.svg",
-      "assetUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner.svg",
+      "thumbnailUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/powerful-animations-assets/assets/svg/football-spinner.svg",
+      "assetUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/powerful-animations-assets/assets/svg/football-spinner.svg",
       "animated": true
     },
     {
@@ -24,8 +24,8 @@
       "category": "Loaders",
       "access": "free",
       "tags": ["svg", "loader", "sports", "football"],
-      "thumbnailUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner-2.svg",
-      "assetUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/assets/svg/football-spinner-2.svg",
+      "thumbnailUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/powerful-animations-assets/assets/svg/football-spinner-2.svg",
+      "assetUrl": "https://raw.githubusercontent.com/PopWarner/PowerAnimationsExtTSPublic/main/powerful-animations-assets/assets/svg/football-spinner-2.svg",
       "animated": true
     }
   ]
